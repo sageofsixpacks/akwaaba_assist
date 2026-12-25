@@ -1,0 +1,17 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "akwaaba-assist-upsa",
+          "appId": "1:000000000000:android:akwaabaassistupsa",
+          "fileOutput": "android/app/google-services.json",
+          "account": "Yahyayakub006@gmail.com"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+rules_version = '2';
+// Cloud Firestore Security Rules for Akwaaba Assist (UPSA Final-Year Project)
+// Linked Firebase Admin Account: Yahyayakub006@gmail.com
+// Enforces AGENTS.md Rule 2 (Zero Citizen Auth) & Rule 3 (6 Bounded Services).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /service_guidance/{docId} {
+      allow read: if true;
+      allow write: if request.auth != null && request.auth.token.email == 'Yahyayakub006@gmail.com';
+    }
+    match /services/{serviceId} {
+      allow read: if serviceId in ['nhis', 'ghana_card', 'passport', 'dvla', 'ecg', 'ssnit'];
+      allow write: if request.auth != null && request.auth.token.email == 'Yahyayakub006@gmail.com';
+    }
+    match /guidance_entries/{entryId} {
+      allow read: if true;
+      allow write: if request.auth != null && request.auth.token.email == 'Yahyayakub006@gmail.com';
+    }
+    match /service_centres/{centreId} {
+      allow read: if true;
+      allow write: if request.auth != null && request.auth.token.email == 'Yahyayakub006@gmail.com';
+    }
+    match /user_feedback/{feedbackId} {
+      allow create: if request.resource.data.rating >= 1 && request.resource.data.rating <= 5;
+      allow read, update, delete: if request.auth != null && request.auth.token.email == 'Yahyayakub006@gmail.com';
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

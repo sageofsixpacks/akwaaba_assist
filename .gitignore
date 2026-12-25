@@ -1,0 +1,29 @@
+# Flutter / Dart build artifacts
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Environment & Secret files (NEVER commit API keys - AGENTS.md Rule 5)
+.env
+.env.local
+*.env
+!.env.example
+
+# IDE / local workspace metadata
+.idea/
+.vscode/
+*.iml
+
+# Android / Gradle local artifacts
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# Python virtual environments & cache for /tools/twi_tts/
+tools/twi_tts/.venv/
+tools/twi_tts/__pycache__/
+*.pyc

@@ -1,0 +1,5 @@
+# GhanaNLP Stable Twi TTS Offline Audio Generation Pipeline Dependencies
+# Repository: https://github.com/GhanaNLP/stable-twi-tts
+stable-twi-tts>=0.1.0
+pydub>=0.25.1
+soundfile>=0.12.1

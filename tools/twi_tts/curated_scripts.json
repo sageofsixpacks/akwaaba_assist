@@ -1,0 +1,218 @@
+[
+  {
+    "service_id": "nhis",
+    "intent_category": "procedures",
+    "output_filename": "nhis_procedures_twi.mp3",
+    "official_source_url": "https://www.nhis.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "To renew your NHIS membership or link your Ghana Card, dial star 9 2 9 hash on any mobile network or use the MyNHIS App. First-time applicants can register at any NHIA district office. Verify details at nhis.gov.gh.",
+    "twi_script": "Sɛ wopɛ sɛ woyɛ wo [NHIS] krataa foforɔ anaa woka [Ghana Card] bɔ ho a, bɔ [star 9 2 9 hash] wɔ wo foonu so anaa fa [MyNHIS App] yɛ. Wɔn a wɔretwerɛ din nea ɛdi kan no bɛtumi akɔ [NHIA District Office]. Hwɛ [nhis.gov.gh]."
+  },
+  {
+    "service_id": "nhis",
+    "intent_category": "documents",
+    "output_filename": "nhis_documents_twi.mp3",
+    "official_source_url": "https://www.nhis.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "Bring your Ghana Card for NHIS registration if you are fifteen or older. For renewals on star 9 2 9 hash, keep your NHIS membership number and Ghana Card ready. Pregnant women need an antenatal clinic card.",
+    "twi_script": "Fa wo [Ghana Card] kɔtwerɛ [NHIS] din sɛ woadi mfeɛ dummenum anaa nea ɛboro saa. Sɛ woreyɛ foforɔ wɔ [star 9 2 9 hash] so a, kura wo [NHIS] nɔma ne [Ghana Card]. Apemfoɔ nso de [Antenatal Clinic Card] ba."
+  },
+  {
+    "service_id": "nhis",
+    "intent_category": "fees",
+    "output_filename": "nhis_fees_twi.mp3",
+    "official_source_url": "https://www.nhis.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "NHIS fees depend on your membership category and are subject to statutory updates. SSNIT contributors, pregnant women, children under eighteen, and adults over seventy qualify for exemptions. Dial star 9 2 9 hash or check nhis.gov.gh for current official rates.",
+    "twi_script": "[NHIS] sika gyina wo gyinabea so na aban tumi sesa no. [SSNIT] adwumayɛfoɔ, apemfoɔ, mmofra, ne mpanimfoɔ mfeɛ aduɔson nya ahofadie. Bɔ [star 9 2 9 hash] fa [Mobile Money] tua anaa hwɛ [nhis.gov.gh]."
+  },
+  {
+    "service_id": "nhis",
+    "intent_category": "centres",
+    "output_filename": "nhis_centres_twi.mp3",
+    "official_source_url": "https://www.nhis.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "NHIA Head Office is at Ridge in Accra, with district offices across all sixteen regions open Monday to Friday, 8 AM to 5 PM. You can also renew anytime by dialing star 9 2 9 hash or visiting nhis.gov.gh.",
+    "twi_script": "[NHIA Head Office] wɔ [Ridge] wɔ [Accra], na wɔwɔ [District Offices] wɔ Ghana mantam dunsia no nyinaa mu, Dwoada kɔsi Fiada. Wobɛtumi nso abɔ [star 9 2 9 hash] anaa woahwɛ [nhis.gov.gh]."
+  },
+  {
+    "service_id": "ghana_card",
+    "intent_category": "procedures",
+    "output_filename": "ghana_card_procedures_twi.mp3",
+    "official_source_url": "https://nia.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "To register for a Ghana Card, bring your birth certificate, passport, or qualified vouchers and your digital address to an NIA office for biometric capture. For replacements, bring a police extract. Verify details at nia.gov.gh.",
+    "twi_script": "Sɛ worekɔtwerɛ [Ghana Card] a, fa wo [Birth Certificate], [Ghana Passport], anaa adansefoɔ ne wo [GhanaPostGPS Digital Address] kɔ [NIA] office ma wɔntwa wo [Biometric] mfonini. Sɛ wo krataa yera a, fa [Police Extract] kɔ. Hwɛ [nia.gov.gh]."
+  },
+  {
+    "service_id": "ghana_card",
+    "intent_category": "documents",
+    "output_filename": "ghana_card_documents_twi.mp3",
+    "official_source_url": "https://nia.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "For a Ghana Card, bring an original birth certificate or valid Ghana passport, plus your digital address. Without those documents, a relative or two qualified Ghana Card holders can vouch for you. Check nia.gov.gh.",
+    "twi_script": "Fa wo [Birth Certificate] ankasa anaa [Ghana Passport] ne wo [Digital Address] kɔ [NIA] office kɔtwerɛ [Ghana Card]. Sɛ wonni bi a, wo busuani anaa adansefoɔ mmienu a wɔwɔ [Ghana Card] bɛtumi adi adanseɛ ama wo. Hwɛ [nia.gov.gh]."
+  },
+  {
+    "service_id": "ghana_card",
+    "intent_category": "fees",
+    "output_filename": "ghana_card_fees_twi.mp3",
+    "official_source_url": "https://nia.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "First-time Ghana Card registration at NIA district offices is free. Card replacements, record updates, and Premium Centre services attract statutory fees that are subject to updates. Never pay unreceipted cash; verify current fees at nia.gov.gh.",
+    "twi_script": "[Ghana Card] twerɛ a ɛdi kan wɔ [NIA District Office] yɛ kwa. Krataa a ayera sesa ne [Premium Centre] deɛ, wotua aban sika a ɛtumi sesa. Ntua sika a wonnya [Official Receipt]; hwɛ [nia.gov.gh]."
+  },
+  {
+    "service_id": "ghana_card",
+    "intent_category": "centres",
+    "output_filename": "ghana_card_centres_twi.mp3",
+    "official_source_url": "https://nia.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "NIA Headquarters is at Shiashie in East Legon, Accra, with regional and district offices across all sixteen regions open Monday to Friday, 8 AM to 5 PM. Find your nearest office at nia.gov.gh.",
+    "twi_script": "[NIA Headquarters] wɔ [Shiashie] wɔ [East Legon, Accra], na wɔwɔ [Regional] ne [District Offices] wɔ mantam dunsia no nyinaa mu Dwoada kɔsi Fiada. Hwɛ adwumayɛbea a ɛbɛn wo wɔ [nia.gov.gh]."
+  },
+  {
+    "service_id": "passport",
+    "intent_category": "procedures",
+    "output_filename": "passport_procedures_twi.mp3",
+    "official_source_url": "https://passport.mfa.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "Apply for a Ghana passport online at passport.mfa.gov.gh. Pay electronically, enter your Ghana Card details, book a Passport Application Centre appointment, and attend in person with your original documents for biometric capture.",
+    "twi_script": "Hyehyɛ [Ghana Passport] wɔ intanɛt so wɔ [passport.mfa.gov.gh]. Tua sika wɔ [Ghana.GOV] so, twerɛ wo [Ghana Card] nsɛm, paw [Passport Application Centre] da, na fa wo nkrataa ankasa kɔ ma wɔntwa wo [Biometric] mfonini."
+  },
+  {
+    "service_id": "passport",
+    "intent_category": "documents",
+    "output_filename": "passport_documents_twi.mp3",
+    "official_source_url": "https://passport.mfa.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "You need a valid Ghana Card, original birth certificate, and two Ghanaian guarantors. For renewals, bring your old passport. Minors need parental IDs and consent, while lost passports require a police extract.",
+    "twi_script": "Wohia wo [Ghana Card], [Birth Certificate] ankasa, ne [Guarantors] mmienu. Sɛ woreyɛ dada foforɔ a, fa wo [Passport] dada no kɔ [PAC] office. Mmofra hia awofoɔ [Parental Consent], na nea ayera nso hia [Police Extract]."
+  },
+  {
+    "service_id": "passport",
+    "intent_category": "fees",
+    "output_filename": "passport_fees_twi.mp3",
+    "official_source_url": "https://passport.mfa.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "Passport fees depend on whether you choose Standard or Expedited service and a 32-page or 48-page booklet. Because fees are subject to statutory updates, always verify current official rates and pay online at passport.mfa.gov.gh.",
+    "twi_script": "[Ghana Passport] sika gyina [Standard] anaa [Expedited] service ne [32-page] anaa [48-page] booklet so. Ɛsiane sɛ aban tumi sesa sika no nti, hwɛ sika pɛpɛɛpɛ no na tua wɔ [passport.mfa.gov.gh] so."
+  },
+  {
+    "service_id": "passport",
+    "intent_category": "centres",
+    "output_filename": "passport_centres_twi.mp3",
+    "official_source_url": "https://passport.mfa.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "Passport Application Centres operate in Accra, Tema, Kumasi, Takoradi, Tamale, Ho, Sunyani, Koforidua, Cape Coast, Wa, and Bolgatanga from Monday to Friday, 8 AM to 5 PM by appointment. Visit passport.mfa.gov.gh.",
+    "twi_script": "[Passport Application Centres] wɔ [Accra], [Tema], [Kumasi], [Takoradi], [Tamale], [Ho], [Sunyani], [Koforidua], [Cape Coast], [Wa], ne [Bolgatanga] Dwoada kɔsi Fiada. Paw wo berɛ wɔ [passport.mfa.gov.gh]."
+  },
+  {
+    "service_id": "dvla",
+    "intent_category": "procedures",
+    "output_filename": "dvla_procedures_twi.mp3",
+    "official_source_url": "https://www.dvla.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "For a new driver's licence, bring your Ghana Card to DVLA, pass an eye test, computer theory test, and practical driving exam. For roadworthy certificates, take your vehicle to an accredited testing station. Visit dvla.gov.gh.",
+    "twi_script": "Fa wo [Ghana Card] kɔ [DVLA] office, yɛ [Eye Test] nhwehwɛmu, na twam wɔ [Computer Theory Test] ne kaa kanni sɔhwɛ mu nya wo [Driver Licence]. Sɛ worepɛ [Roadworthy Certificate] a, fa wo kaa kɔ [PVIS Testing Station]. Hwɛ [dvla.gov.gh]."
+  },
+  {
+    "service_id": "dvla",
+    "intent_category": "documents",
+    "output_filename": "dvla_documents_twi.mp3",
+    "official_source_url": "https://www.dvla.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "Bring your Ghana Card and an accredited eye test report for driver's licence services. First-time applicants also need a driving school certificate. For roadworthy inspection, bring your vehicle, registration book, and valid motor insurance.",
+    "twi_script": "Fa wo [Ghana Card] ne [Eye Test Report] kɔ [DVLA] office. Wɔn a wɔrepɛ [Driver Licence] foforɔ hia [Driving School Certificate]. [Roadworthy] nso, fa wo kaa, [Vehicle Registration] krataa, ne [Motor Insurance] a ɛyɛ adwuma kɔ."
+  },
+  {
+    "service_id": "dvla",
+    "intent_category": "fees",
+    "output_filename": "dvla_fees_twi.mp3",
+    "official_source_url": "https://www.dvla.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "DVLA fees depend on your licence class or vehicle weight and are subject to statutory updates. Always check the official fee chart at dvla.gov.gh and pay only at the bank cashier inside the DVLA office.",
+    "twi_script": "[DVLA] sika gyina [Licence Class] anaa kaa kɛseyɛ so, na aban tumi sesa no. Hwɛ sika nokware no wɔ [dvla.gov.gh] na tua wɔ [Bank Cashier] a ɛwɔ [DVLA] office dan mu nko ara."
+  },
+  {
+    "service_id": "dvla",
+    "intent_category": "centres",
+    "output_filename": "dvla_centres_twi.mp3",
+    "official_source_url": "https://www.dvla.gov.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "DVLA Head Office is in Cantonments, Accra, with stations at 37, Weija, Tema, Kumasi, Takoradi, Tamale, and all regional capitals open Monday to Friday, 8 AM to 5 PM. Find stations at dvla.gov.gh.",
+    "twi_script": "[DVLA Head Office] wɔ [Cantonments] wɔ [Accra], na wɔwɔ adwumayɛbea wɔ [37], [Weija], [Tema], [Kumasi], [Takoradi], [Tamale], ne mantam nyinaa mu Dwoada kɔsi Fiada. Hwɛ [dvla.gov.gh]."
+  },
+  {
+    "service_id": "ecg",
+    "intent_category": "procedures",
+    "output_filename": "ecg_procedures_twi.mp3",
+    "official_source_url": "https://www.ecg.com.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "Dial star 2 2 6 hash or use the ECG PowerApp to buy prepaid electricity, pay postpaid bills, or report faults. For a new meter, apply at your ECG district office with a certified wiring certificate. Visit ecg.com.gh.",
+    "twi_script": "Bɔ [star 2 2 6 hash] anaa fa [ECG PowerApp] tɔ [Prepaid] stima, tua [Postpaid] ka, anaa bɔ stima haw amanneɛ. Sɛ worepɛ mita foforɔ a, fa [Certified Wiring Certificate] kɔ [ECG District Office]. Hwɛ [ecg.com.gh]."
+  },
+  {
+    "service_id": "ecg",
+    "intent_category": "documents",
+    "output_filename": "ecg_documents_twi.mp3",
+    "official_source_url": "https://www.ecg.com.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "To apply for a new ECG meter, bring your Ghana Card, an Energy Commission certified electrical wiring certificate, property ownership or landlord consent documents, and your GhanaPostGPS digital address. Verify details at ecg.com.gh.",
+    "twi_script": "Sɛ worepɛ [ECG] mita foforɔ a, fa wo [Ghana Card], [Energy Commission Electrical Wiring Certificate], fie krataa anaa efiewura kwan-ma krataa, ne wo [GhanaPostGPS Digital Address] kɔ [ECG] office. Hwɛ [ecg.com.gh]."
+  },
+  {
+    "service_id": "ecg",
+    "intent_category": "fees",
+    "output_filename": "ecg_fees_twi.mp3",
+    "official_source_url": "https://www.ecg.com.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "ECG electricity tariffs are regulated by the PURC and are subject to quarterly updates, while new meter costs depend on an official site survey. Pay strictly cashless via star 2 2 6 hash or ECG PowerApp. Verify at ecg.com.gh.",
+    "twi_script": "[PURC] na ɛhyɛ [ECG] stima boɔ na ɛtumi sesa, na mita foforɔ ka nso gyina [Site Survey] so. Tua sika biara wɔ [star 2 2 6 hash] anaa [ECG PowerApp] so. Hwɛ [ecg.com.gh]."
+  },
+  {
+    "service_id": "ecg",
+    "intent_category": "centres",
+    "output_filename": "ecg_centres_twi.mp3",
+    "official_source_url": "https://www.ecg.com.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "ECG Head Office is at Electro-Volta House in Accra, with district offices open Monday to Friday, 8 AM to 5 PM. For 24-hour fault reporting, call 0 3 0 2, 6 1 1, 6 1 1 or dial star 2 2 6 hash. Visit ecg.com.gh.",
+    "twi_script": "[ECG Head Office] wɔ [Electro-Volta House] wɔ [Accra], na [District Offices] bue Dwoada kɔsi Fiada. Sɛ stima haw ba a, frɛ [0 3 0 2, 6 1 1, 6 1 1] anaa bɔ [star 2 2 6 hash]. Hwɛ [ecg.com.gh]."
+  },
+  {
+    "service_id": "ssnit",
+    "intent_category": "procedures",
+    "output_filename": "ssnit_procedures_twi.mp3",
+    "official_source_url": "https://www.ssnit.org.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "To merge your SSNIT number with your Ghana Card, dial star 7 1 1 star 9 hash. You can register for SSNIT or the self-employed SEED scheme and check contribution statements at any SSNIT branch or ssnit.org.gh.",
+    "twi_script": "Sɛ wopɛ sɛ woka wo [SSNIT] nɔma ne [Ghana Card] bom a, bɔ [star 7 1 1 star 9 hash]. Wobɛtumi atwerɛ [SSNIT] anaa [SEED] din na woahwɛ wo kontabuo wɔ [SSNIT Branch] office anaa [ssnit.org.gh]."
+  },
+  {
+    "service_id": "ssnit",
+    "intent_category": "documents",
+    "output_filename": "ssnit_documents_twi.mp3",
+    "official_source_url": "https://www.ssnit.org.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "Bring your valid Ghana Card, employment details, and beneficiary information for SSNIT registration. When claiming pension benefits, also bring proof of an active bank account in your name. Verify requirements at ssnit.org.gh.",
+    "twi_script": "Fa wo [Ghana Card], w'adwuma ho nsɛm, ne wo [Beneficiaries] din kɔ [SSNIT] office kɔtwerɛ din. Sɛ worebɛgye pɛnhyɛn sika a, fa wo [Bank Account] adanseɛ krataa ka ho. Hwɛ [ssnit.org.gh]."
+  },
+  {
+    "service_id": "ssnit",
+    "intent_category": "fees",
+    "output_filename": "ssnit_fees_twi.mp3",
+    "official_source_url": "https://www.ssnit.org.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "SSNIT registration, Ghana Card merger on star 7 1 1 star 9 hash, and benefit claims are free. Pension contribution rates are governed by the National Pensions Act and are subject to statutory updates. Verify at ssnit.org.gh.",
+    "twi_script": "[SSNIT] din twerɛ, [star 7 1 1 star 9 hash] kabom, ne pɛnhyɛn hwehwɛ yɛ kwa. Bosome pɛnhyɛn sika nhyehyɛeɛ di [National Pensions Act] mmara so. Hwɛ nokware no wɔ [ssnit.org.gh]."
+  },
+  {
+    "service_id": "ssnit",
+    "intent_category": "centres",
+    "output_filename": "ssnit_centres_twi.mp3",
+    "official_source_url": "https://www.ssnit.org.gh",
+    "last_verified_date": "2026-10-15",
+    "english_script": "SSNIT Head Office is at Pension House in Ridge, Accra, with over fifty branches across all sixteen regions open Monday to Friday, 8 AM to 5 PM. Call 0 3 0 2, 6 1 1, 6 2 2 or visit ssnit.org.gh.",
+    "twi_script": "[SSNIT Head Office] wɔ [Pension House] wɔ [Ridge, Accra], na wɔwɔ [Branches] boro aduonum wɔ mantam dunsia no nyinaa mu Dwoada kɔsi Fiada. Frɛ [0 3 0 2, 6 1 1, 6 2 2] anaa hwɛ [ssnit.org.gh]."
+  }
+]
