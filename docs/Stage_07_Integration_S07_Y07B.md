@@ -6,7 +6,7 @@
 ---
 
 ## 1. Controlled Integrated Build & Test Environment (`S07`)
-* **Exact Git Build ID (Commit Hash):** `[PASTE_SHORT_HASH_HERE]` (branch: `samuel-stage-07`, synced from `main`)
+* **Exact Git Build ID (Commit Hash):** `[e70093a]` (branch: `samuel-stage-07`, synced from `main`)
 * **Framework & Runtime:** Flutter `3.50.4` (stable channel) • Dart `3.14.4` • Minimum Android SDK `23`
 * **Integrated Layers Verified:**
   * Presentation (`HomeScreen`, `ActiveListeningScreen`, `ConfirmationGateScreen`, `ServiceGuidanceScreen`)
